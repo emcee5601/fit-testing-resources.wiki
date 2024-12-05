@@ -72,5 +72,5 @@ Pros:
 Cons:
 - expensive
 
-## Examples:
+Examples:
 - https://www.google.com/search?q=mask+fit+test+probe+installer
