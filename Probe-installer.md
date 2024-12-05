@@ -55,6 +55,7 @@ Cons:
 - Requires alignment of the awl and receptacle
 - Awl is pretty stabby
 - May need custom receptacle
+- Applying force is awkward: either requires 2 hands or bodyweight
 
 Examples:
 - TODO
