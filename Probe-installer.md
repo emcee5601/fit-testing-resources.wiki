@@ -1,6 +1,6 @@
 # Probe Installer Options
 
-## Ceiling grid punch pliers
+## Ceiling grid punch pliers ($10)
 
 These seem to punch standard sized holes around 3.25mm in diameter, intended for 1/8" (3.175mm) rivets. Make sure the punch pin length is longer than the probe height. 13 mm is probably long enough. Since the inner diameter of the probes are around 3mm, these pins will need to be ground down to 3mm diameter.
 
@@ -20,7 +20,7 @@ Examples:
 - https://www.amazon.com/dp/B089358G69
 
 
-## Center punch + Drill block
+## Center punch + Drill block ($20)
 
 Use a 1/8" center punch to drive the probe through the mask into a drill block. 1/8" (3.175mm) is larger than the tapered end of the probe, but the force of the punch will deform the tapered end and overcome it.  Make sure the moving part of the punch has a platform that will hit the flange since that will be what pushes the probe through the filter material.  The drill block is necessary to hold the push nut in place and receive the probe/punch pin.
 
@@ -62,7 +62,7 @@ Examples:
 
 
 
-## Commercial probe installers
+## Commercial probe installers ($70 - $329)
 
 Several of these are available.
 
