@@ -2,7 +2,7 @@
 
 Everything here is optional. But maybe they'll make life easier.
 
-# Condensation in the tubes
+# For condensation in the tubes
 
 Need to blow out the condensation in the tube with something?  Atmospheric air is preferred.  Using those compressed air cans is wasteful ($), bad for the environment (greenhouse gases), toxic (most of the text on the can is warnings), but fast.
 
