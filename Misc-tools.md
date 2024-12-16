@@ -1,0 +1,46 @@
+# These additions should help with some processes
+
+Everything here is optional. But maybe they'll make life easier.
+
+# Condensation in the tubes
+
+Need to blow out the condensation in the tube with something?  Atmospheric air is preferred.  Using those compressed air cans is wasteful ($), bad for the environment (greenhouse gases), toxic (most of the text on the can is warnings), but fast.
+
+A portable electric air blower can work. One designed to inflate sports balls or tires is better than one designed for pool inflatables.
+
+## Ball / tire pump
+
+Attach a portable ball inflator to the tube. Let it blow air through the tube to push out / evaporate the condensation.
+
+Pros:
+- cheapish
+- no toxic chemicals
+- achieves good airflow through the tube
+
+Cons:
+- kinda big, but it'll fit in one of the slots in the standard case.
+- kinda loud
+- needs an adapter (tubing that fits around the outside of the tubes, something like 6mm ID should do)
+
+
+Example:
+- $13: https://www.amazon.com/dp/B0CSYT9K5F 
+
+
+## Pool inflatables pump
+
+These are designed for things that don't build up pressure, like pool inflatables. Useable, but not as good as a ball pump.
+
+Pros:
+- cheap
+- no toxic chemicals
+- can be pretty small
+
+Cons:
+- slowish
+- loud
+- needs an adapter (same as above)
+- not a lot of airflow goes through the tube because the length of the tube increase pressure and these things aren't made to work against pressure.
+
+Example:
+- $10: https://www.amazon.com/dp/B0D48JPP1F
