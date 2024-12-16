@@ -60,6 +60,8 @@ Cons:
 Examples:
 - TODO
 
+Demo:
+- https://x.com/ParentMishmash/status/1779244028422234334
 
 
 ## Commercial probe installers ($70 - $329)
