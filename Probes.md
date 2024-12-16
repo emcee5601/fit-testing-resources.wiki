@@ -51,3 +51,38 @@ Cons:
 
 Examples:
 - https://www.google.com/search?q=mask+fit+test+probes
+
+
+## Hollow rivets ($0.05 each + starlock washers)
+
+(not recommended) While these can work, installation options are more limited vs the wider flange options. Installation success is also less consistent because sometimes the rivet can go through the hole punched into the filter material because the flange is so narrow.
+
+
+Pros:
+- Commodity items
+- Cheap
+
+Cons:
+- Flange is pretty narrow. Maybe not enough overlap between flange and filter material. 
+- Installation can be finicky and rivet may go completely through the hole.
+- Using a centerpunch to install risks cutting the filter material.
+- Matching washers are thin, reducing installer options. (Ceiling grid punch pliers don't work.)
+
+Examples:
+- 4mm x 8mm Through Hole Copper Hollow Rivets: https://www.amazon.com/dp/B07RHNNB2P 
+- 4mm x 10mm: https://www.amazon.com/dp/B07RKWVNDM
+
+
+## Internal Tooth Star Lock Washers ($0.02 each)
+These can be paired with the hollow rivets above. Make sure to get the ones with ID 3 or 3.5mm so they can grab onto the rivet. 4mm ID ones won't grab onto them at all.
+
+Pros:
+- cheap
+- commodity item
+
+Cons:
+- These are pretty thin, so there are fewer installer options.
+- Not much margin for error on installation an fit.
+
+Examples:
+- M3 Internal Tooth Star Lock Washers: https://www.amazon.com/dp/B0CG39FWNQ
