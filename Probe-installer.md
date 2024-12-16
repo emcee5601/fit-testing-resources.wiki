@@ -45,7 +45,7 @@ Examples:
 
 ## Awl + receptacle 
 
-Use an awl to drive the probe through the filter material and into a receptacle which holds the push nut.
+Use an awl to drive the probe through the filter material and into a receptacle which holds the push nut. The base of the awl's shank should be no more more than 1/8" (3.175mm) in diameter so it can fit through the probe.  The handle should be pushing against the flange to drive the probe through the push nut.
 
 Pros:
 - Should work with any mask
