@@ -52,7 +52,7 @@ Example:
 
 These fit on the probe. Probes are 4mm OD.
 
-- 3.5mm end caps ($8 for 200): https://www.amazon.com/dp/B08HL7Z5K6
+- 3.5mm end caps ($7-8 for 200): https://www.amazon.com/dp/B08HL7Z5K6
   * these are much longer than necessary. Cut off the excess for a better fit. 1/2 is reasonable.
 - 3mm versions are on the tight side
 
