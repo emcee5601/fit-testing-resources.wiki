@@ -2,7 +2,7 @@
 
 Everything here is optional. But maybe they'll make life easier.
 
-# For condensation in the tubes
+# Clearing out the condensation in the tubes
 
 Need to blow out the condensation in the tube with something?  Atmospheric air is preferred.  Using those compressed air cans is wasteful ($), bad for the environment (greenhouse gases), toxic (most of the text on the can is warnings), but fast.
 
@@ -44,3 +44,11 @@ Cons:
 
 Example:
 - $10: https://www.amazon.com/dp/B0D48JPP1F
+
+
+# Plugging up the hole in a probed mask
+
+Rubber end caps fit on the probe. Probes are 4mm OD.
+
+- 3.5mm end caps ($8 for 200): https://www.amazon.com/dp/B08HL7Z5K6
+  * these are much longer than necessary. Cut off the excess for a better fit. 1/2 is reasonable.
