@@ -48,7 +48,17 @@ Example:
 
 # Plugging up the hole in a probed mask
 
-Rubber end caps fit on the probe. Probes are 4mm OD.
+## Rubber end caps
+
+These fit on the probe. Probes are 4mm OD.
 
 - 3.5mm end caps ($8 for 200): https://www.amazon.com/dp/B08HL7Z5K6
   * these are much longer than necessary. Cut off the excess for a better fit. 1/2 is reasonable.
+
+## Hot glue
+
+Not easily reversible.
+
+## Crimping
+
+Crimping the probe should theoretically work. Not reversible.
