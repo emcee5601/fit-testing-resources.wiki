@@ -51,7 +51,7 @@ Cons:
 
 Examples:
 - https://www.google.com/search?q=mask+fit+test+probes
-
+- A company called 柴田科学(Shibata Kagaku) in Japan also makes these. They're called "tube joint sets type m" (6800 yen (~$43) for 100): https://www.axel-gl.com/en/asone/d/2-4311-32/ 
 
 ## Hollow rivets ($0.05 each + starlock washers)
 
