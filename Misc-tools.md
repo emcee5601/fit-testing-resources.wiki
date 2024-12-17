@@ -20,7 +20,7 @@ Pros:
 Cons:
 - kinda big, but it'll fit in one of the slots in the standard case.
 - kinda loud
-- needs an adapter (tubing that fits around the outside of the tubes, something like 6mm ID should do)
+- needs an adapter (tubing that fits around the outside of the tubes. The tubes are 6mm OD, so maybe 5mm ID / 8mm OD tube like this one would work: https://www.amazon.com/dp/B07PPV94K9)
 
 
 Example:
