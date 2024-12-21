@@ -30,12 +30,12 @@ Pros:
 - Cheap
 
 Cons:
-- Minimum order is 50k units
+- Minimum order is 50,000 units or more
 - Flange doesn't appear to be tapered. Not sure if it would make a difference.
 
 Examples:
-- Aluminum: https://www.alibaba.com/product-detail/Good-Quality-Aluminum-Hollow-Rivet-for_1601193259026.html
-
+- Aluminum, min order 50,000 units: https://www.alibaba.com/product-detail/Good-Quality-Aluminum-Hollow-Rivet-for_1601193259026.html
+- min order 1,000,000 units: https://www.alibaba.com/product-detail/probes_1601216196274.html  
 
 ## Push nuts / internal tooth star lock washers ($0.04 shipped)
 These are paired with the eyelets above.
