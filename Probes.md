@@ -4,6 +4,14 @@
 
 ## Snap fastener eyelets ($0.07 - $0.14 each shipped + push nuts)
 
+These seem reasonably standard with 4mm OD posts. 
+
+1/4" (6.35mm) posts seems to be the most common size. These are too short.
+
+5/16" (7.9mm) posts are usually good enough. Sometimes will be too short and can unexpectedly detach from the tube during movement. Be sure to insert fully into the tube. These are sometimes referred to as "long post".
+
+3/8" (9.5mm) posts are about the same length as the Nukit probes. These are generally 2x the price of 5/16" ones, but should be long enough in most situations. At this length, unexpectedly detaching from the tube shouldn't be a concern if fully inserted into the tube.  These are sometimes referred to as "extra long post".
+
 Pros:
 - Commodity items
 - Cheaper than commercial probes
