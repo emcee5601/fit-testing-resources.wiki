@@ -28,6 +28,7 @@ Examples:
 
 Pros:
 - Cheap
+- might come with push nuts (double check with the vendor)
 
 Cons:
 - Minimum order is 50,000 units or more
@@ -39,6 +40,10 @@ Examples:
 
 ## Push nuts / internal tooth star lock washers ($0.04 shipped)
 These are paired with the eyelets above.
+
+||||
+|---|---|---|
+|<img width=100 src="https://m.media-amazon.com/images/I/51tzXX90WkL._SX522_.jpg">|3.5mm ID|[example](https://www.amazon.com/dp/B0CX5DX993)|
 
 Examples:
 - 3.5mm ID: https://www.amazon.com/dp/B0CX5DX993
