@@ -47,7 +47,7 @@ These are paired with the eyelets above.
 
 ||||
 |---|---|---|
-|<img width=100 src="https://m.media-amazon.com/images/I/51tzXX90WkL._SX522_.jpg">|3.5mm ID|[example](https://www.amazon.com/dp/B0CX5DX993)|
+|<img width=100 src="https://m.media-amazon.com/images/I/51tzXX90WkL._SX522_.jpg">|3.5mm ID. These go with the eyelets above.|[example](https://www.amazon.com/dp/B0CX5DX993)|
 
 Examples:
 - 3.5mm ID: https://www.amazon.com/dp/B0CX5DX993
