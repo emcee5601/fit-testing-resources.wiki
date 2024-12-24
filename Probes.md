@@ -74,6 +74,9 @@ Examples:
 
 (not recommended) While these can work, installation options are more limited vs the wider flange options. Installation success is also less consistent because sometimes the rivet can go through the hole punched into the filter material because the flange is so narrow.
 
+||||
+|---|---|---|
+|<img width=100 src="https://m.media-amazon.com/images/I/51+tRV5nNdL._AC_SX679_.jpg">|4mm x 10mm hollow rivets. The flange on these are narrow. There's a chance these will go through the hole in the mask.|[example](https://www.amazon.com/dp/B07RKWVNDM)|
 
 Pros:
 - Commodity items
