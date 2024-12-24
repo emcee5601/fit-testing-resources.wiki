@@ -4,6 +4,10 @@
 
 These seem to punch standard sized holes around 3.25mm in diameter, intended for 1/8" (3.175mm) rivets. Make sure the punch pin length is longer than the probe height. 13 mm is probably long enough. Since the inner diameter of the probes are around 3mm, these pins will need to be ground down to 3mm diameter.
 
+||||
+|---|---|---|
+|<img width=100 src="https://m.media-amazon.com/images/I/41wMYKyo1dL._AC_SX679_.jpg">| Ceiling Grid Punch Pliers. Best if the sharp punching bit is at least 13mm in length so it can fit completely through the longest probes. The one in this example is 15mm.|[example](https://www.amazon.com/dp/B089358G69)|
+
 Pros:
 - No alignment problems
 - 1 piece
