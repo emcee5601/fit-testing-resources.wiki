@@ -96,6 +96,10 @@ Examples:
 ## Internal Tooth Star Lock Washers ($0.02 each)
 These can be paired with the hollow rivets above. Make sure to get the ones with ID 3 or 3.5mm so they can grab onto the rivet. 4mm ID ones won't grab onto them at all.
 
+||||
+|---|---|---|
+|<img width=100 src="https://m.media-amazon.com/images/I/61afNMg+QmL._SX522_.jpg">|M3. These go with the hollow rivets above.|[example](https://www.amazon.com/dp/B0CG39FWNQ)|
+
 Pros:
 - cheap
 - commodity item
