@@ -6,11 +6,11 @@
 
 These seem reasonably standard with 4mm OD posts. 
 
-||||
+|image|notes|examples|
 |---|---|---|
-|<img src="https://www.dotfasteners.com/media/catalog/product/cache/ebe71bcff065d4603152b3b95f4bc1f9/9/3/93-ZS-10412---U-Durable-Post.jpg">| 1/4" (6.35mm) posts seems to be the most common size. These are too short.|[example](https://www.dotfasteners.com/catalogsearch/result/?q=eyelets+1%2F4)|
-|<img width=200 src="https://cdn11.bigcommerce.com/s-8n8shfszlt/images/stencil/2560w/products/31385/60393/6a050828-6cf7-4898-a65a-d993ae5c36ef_279751_1__25427.1708756263.jpg">| 5/16" (7.9mm) posts are usually good enough. Sometimes will be too short and can unexpectedly detach from the tube during movement. Be sure to insert fully into the tube. These are sometimes referred to as "long post".|[example](https://www.sailrite.com/Snap-Pull-The-Dot-Eyelet-5-16-Nickel-Plated-Key-D)|
-|<img src="https://www.dotfasteners.com/media/catalog/product/cache/ebe71bcff065d4603152b3b95f4bc1f9/9/3/93-bs-10414---a-durable-post.jpg">|3/8" (9.5mm) posts are about the same length as the Nukit probes. These are generally 2x the price of 5/16" ones, but should be long enough in most situations. At this length, unexpectedly detaching from the tube shouldn't be a concern if fully inserted into the tube.  These are sometimes referred to as "extra long post".|[example](https://www.dotfasteners.com/catalogsearch/result/?q=eyelets+3%2F8)|
+|<img src="https://www.dotfasteners.com/media/catalog/product/cache/ebe71bcff065d4603152b3b95f4bc1f9/9/3/93-ZS-10412---U-Durable-Post.jpg">| 1/4" (6.35mm) posts seems to be the most common size. These are too short.|https://www.dotfasteners.com/catalogsearch/result/?q=eyelets+1%2F4|
+|<img width=200 src="https://cdn11.bigcommerce.com/s-8n8shfszlt/images/stencil/2560w/products/31385/60393/6a050828-6cf7-4898-a65a-d993ae5c36ef_279751_1__25427.1708756263.jpg">| 5/16" (7.9mm) posts are usually good enough. Sometimes will be too short and can unexpectedly detach from the tube during movement. Be sure to insert fully into the tube. These are sometimes referred to as "long post".|https://www.sailrite.com/Snap-Pull-The-Dot-Eyelet-5-16-Nickel-Plated-Key-D|
+|<img src="https://www.dotfasteners.com/media/catalog/product/cache/ebe71bcff065d4603152b3b95f4bc1f9/9/3/93-bs-10414---a-durable-post.jpg">|3/8" (9.5mm) posts are about the same length as the Nukit probes. These are generally 2x the price of 5/16" ones, but should be long enough in most situations. At this length, unexpectedly detaching from the tube shouldn't be a concern if fully inserted into the tube.  These are sometimes referred to as "extra long post".|https://www.dotfasteners.com/catalogsearch/result/?q=eyelets+3%2F8|
 
 Pros:
 - Commodity items
