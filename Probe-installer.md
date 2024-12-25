@@ -72,6 +72,11 @@ Demo:
 
 Several of these are available.
 
+||||
+|---|---|---|
+|<img width=200 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXvz-NH8L7u5czDJZcq86gWyp-YeEdaXUn4qcUEikvAjqrHlk-ySgP9o4R9Q0w4MpWYt8&usqp=CAU">|||
+|<img width=200 src="https://accutec.com/wp-content/uploads/2018/12/AccuPUNCH-1.jpg">|||
+
 Pros:
 - Purpose made
 - Works with all masks
