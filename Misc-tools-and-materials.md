@@ -54,6 +54,10 @@ Example:
 
 ## Rubber end caps
 
+||||
+|---|---|---|
+|<img width=100 src="https://m.media-amazon.com/images/I/41x1zDyoY6S._AC_SX679_.jpg">|Rubber end cap|[example](https://www.amazon.com/dp/B08HL7Z5K6)|
+
 These fit on the probe. Probes are 4mm OD.
 
 - 3.5mm end caps ($7-8 for 200): https://www.amazon.com/dp/B08HL7Z5K6
