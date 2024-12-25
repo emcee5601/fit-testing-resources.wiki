@@ -75,6 +75,10 @@ Crimping the probe should theoretically work. Not reversible.
 
 # Sampling tube options
 
+||||
+|---|---|---|
+|<img width=100 src="https://m.media-amazon.com/images/I/51-b9ouPrpL._SX522_.jpg">||[example](https://www.amazon.com/dp/B09B3H1TBS)|
+
 1/8" ID, 1/4" OD seems to be the right size. 5 feet per tube. The ambient tube is a couple of inches shorter.
 
 Examples:
