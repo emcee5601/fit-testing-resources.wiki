@@ -12,6 +12,7 @@ Pros:
 - No alignment problems
 - 1 piece
 - Easy to control applied force
+- cuts a clean hole in the filter material
 
 Cons:
 - Requires modification
