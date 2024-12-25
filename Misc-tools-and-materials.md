@@ -12,6 +12,10 @@ A portable electric air blower can work. One designed to inflate sports balls or
 
 Attach a portable ball inflator to the tube. Let it blow air through the tube to push out / evaporate the condensation.
 
+||||
+|---|---|---|
+|<img width=100 src="https://m.media-amazon.com/images/I/71ZpmI0HabL._AC_SX679_.jpg">|Ball pump. These will hold pressure so they can push air through a long tube with fewer problems.|[example](https://www.amazon.com/dp/B0CSYT9K5F?)|
+
 Pros:
 - cheapish
 - no toxic chemicals
