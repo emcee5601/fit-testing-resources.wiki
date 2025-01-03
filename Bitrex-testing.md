@@ -18,9 +18,12 @@ From https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134AppA
 
 A replacement kit contains the medicine cup. That's the part that will aerosolize the bitrex. A hand pump can supply the air in a controlled fashion.
 
-- nebulizer replacement parts ($6): https://www.amazon.com/dp/B07XRTDFF4
-- blood pressure bulb pump: https ($8 for 2): https://www.amazon.com/dp/B07QB122ZG
-  * these are usually latex
+||notes|example|
+|---|---|---|
+|<img width=200 src="https://m.media-amazon.com/images/I/814iSGEyhtL._AC_SX679_.jpg">|nebulizer replacement parts ($6)|https://www.amazon.com/dp/B07XRTDFF4|
+|<img width=200 src="https://m.media-amazon.com/images/I/416s0gm43oL._AC_SX679_.jpg">|blood pressure bulb pump: https ($8 for 2) <br> * these are usually latex |https://www.amazon.com/dp/B07QB122ZG|
+
+  
 
 The bulb pump fits on the other end of the long tube in the replacement kit. Turn the knob so airflow goes in one direction: in the direction of the tube. This will prevent the bulb from sucking bitrex out of the medicine cup into the tube.
 
@@ -30,6 +33,7 @@ These kits are ready to go.
 
 ## Fit Test 4 All kit ($40)
 
-These are popular and sell out fast.
 
-https://fittests4all.bigcartel.com/product/home-fit-test-1
+||||
+|---|---|---|
+|<img width=200 src="https://assets.bigcartel.com/product_images/370793653/more-cropped.jpg?auto=format&fit=max&w=1050">|Fit Test 4 All kits. $40. These are popular and sell out fast.|https://fittests4all.bigcartel.com/product/home-fit-test-1|
