@@ -7,23 +7,23 @@ Make your own kit. Minimum items are
 * a nebulizer or equivalent
 * some sort of hood
 
-## Bitrex ($28)
+## Bitrex (~$30)
 
 From https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134AppA it appears that the sensitivity solution is about 8% the concentration of the test solution. So 1 part test solution to 11.5 parts 5% saline (or distilled water) should produce the sensitivity solution.
 
 ||notes|example|
 |---|---|---|
-|<img width=200 src="https://m.media-amazon.com/images/I/61Xs0vxG4YL._SX522_.jpg">|testing solution ($28 for 55mL) | https://www.amazon.com/dp/B000TBN93K|
-|<img width=200 src="https://m.media-amazon.com/images/I/61ebZSSkJ+L._SX522_.jpg">|pipettes ($7 for 100, or $3.60 for 10). Optional. They'll make liquid measurements easier| https://www.amazon.com/dp/B0C4JV8MZJ|
+|<img width=200 src="https://m.media-amazon.com/images/I/61Xs0vxG4YL._SX522_.jpg">|testing solution | $28 for 55mL: https://www.amazon.com/dp/B000TBN93K|
+|<img width=200 src="https://m.media-amazon.com/images/I/61ebZSSkJ+L._SX522_.jpg">|pipettes. Optional. They'll make liquid measurements easier| $7 for 100, or $3.60 for 10: https://www.amazon.com/dp/B0C4JV8MZJ|
 
-## Nebulizer ($10-14)
+## Nebulizer (~$12)
 
 A replacement kit contains the medicine cup. That's the part that will aerosolize the bitrex. A hand pump can supply the air in a controlled fashion.
 
 ||notes|example|
 |---|---|---|
-|<img width=200 src="https://m.media-amazon.com/images/I/814iSGEyhtL._AC_SX679_.jpg">|nebulizer replacement parts ($6)|https://www.amazon.com/dp/B07XRTDFF4|
-|<img width=200 src="https://m.media-amazon.com/images/I/416s0gm43oL._AC_SX679_.jpg">|blood pressure bulb pump: https ($8 for 2) <br> * these are usually latex |https://www.amazon.com/dp/B07QB122ZG|
+|<img width=200 src="https://m.media-amazon.com/images/I/814iSGEyhtL._AC_SX679_.jpg">|nebulizer replacement parts |$6: https://www.amazon.com/dp/B07XRTDFF4|
+|<img width=200 src="https://m.media-amazon.com/images/I/416s0gm43oL._AC_SX679_.jpg">|blood pressure bulb pump: https <br> * these are usually latex | $8 for 2: https://www.amazon.com/dp/B07QB122ZG|
 
   
 
