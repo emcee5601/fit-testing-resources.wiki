@@ -18,7 +18,9 @@ From https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134AppA
 
 ## Nebulizer (~$12)
 
-A replacement kit contains the medicine cup. That's the part that will aerosolize the bitrex. A hand pump can supply the air in a controlled fashion.
+A nebulizer replacement kit contains the medicine cup. That's the part that will aerosolize the bitrex. A hand pump can supply the air in a controlled fashion. 
+
+An ultrasonic humidifier might work, but it might also break down the bitrex. A mister or perfume atomizer might work, but it might produce particles that are too large.
 
 ||notes|example|
 |---|---|---|
@@ -28,6 +30,16 @@ A replacement kit contains the medicine cup. That's the part that will aerosoliz
   
 
 The bulb pump fits on the other end of the long tube in the replacement kit. Turn the knob so airflow goes in one direction: in the direction of the tube. This will prevent the bulb from sucking bitrex out of the medicine cup into the tube.
+
+## Some sort of hood
+
+Goes over your head. Restricts where the bitrex fog can go so it doesn't get too diluted. Nice to have a window to look out of, especially if self-administering.
+
+||||
+|---|---|---|
+|<img width=200 src="https://m.media-amazon.com/images/I/31PscUFURSL.jpg">|This looks like a paper grocery bag with plastic wrap window cut out||
+|<img width=200 src="https://m.media-amazon.com/images/I/71fJiE1q5+L._SX522_.jpg">|A fancy hood. The photo has other items, but the description on this item says it's just the hood. A paper grocery bag should work just fine.|$28: https://www.amazon.com/dp/B00Y32DF0S|
+
 
 # Ready-made kits
 
