@@ -125,11 +125,12 @@ Examples:
 "Sandwich" configuration: One magnet on the inside of the mask, one magnet on the outside of the mask. Mask and probe in between the magnets. Line up the holes.
 
 Pros:
-- reuseable
+- reusable
 
 Cons:
 - neodymium magnets must be handled with care: https://www.google.com/search?q=neodymium+magnets+safety 
-
+- increased weight on mask
+- might have more leakage between probe and mask if magnets separate resulting in lower scores
 
 |||examples|
 |---|---|---|
