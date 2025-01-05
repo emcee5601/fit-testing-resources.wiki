@@ -124,6 +124,13 @@ Examples:
 
 "Sandwich" configuration: One magnet on the inside of the mask, one magnet on the outside of the mask. Mask and probe in between the magnets. Line up the holes.
 
+Pros:
+- reuseable
+
+Cons:
+- neodymium magnets must be handled with care: https://www.google.com/search?q=neodymium+magnets+safety 
+
+
 |||examples|
 |---|---|---|
 |<img width=1000 src="https://ae-pic-a1.aliexpress-media.com/kf/S9a2a890bddf84c1daf67b48fad6a7b8ea.jpg_960x960q75.jpg_.avif">|16mm OD x 8mm ID x 6mm tall N35 ring magnet. In sandwich configuration with a Nukit probe (steel) through a Zimi KN100 filter, it requires anywhere from 600g - 1200g force to separate the magnets. It's possible to separate just one side of the magnets with about 600g force by using a lever action with the connected tube. Pressing directly through the axis of the holes, the magnets will fully separate after about 1200g of force.|https://www.aliexpress.us/item/2251832811903051.html|
