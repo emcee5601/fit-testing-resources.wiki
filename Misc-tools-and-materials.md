@@ -83,3 +83,10 @@ Crimping the probe should theoretically work. Not reversible.
 
 Examples:
 - PVC. These seem a bit stiff, but serviceable. $12 for 50'. That's enough for 5 pairs of tubes. https://www.amazon.com/dp/B09B3H1TBS
+
+
+# Power adapter
+
+||||
+|---|---|---|
+|<img width=100 src="https://m.media-amazon.com/images/I/61nHhedZFzL._AC_SX679_.jpg">|5V USB-A to 5.5mm x 2.5mm barrel connector|example: this is a pack of 2: https://www.amazon.com/dp/B079ZY3MQB|
