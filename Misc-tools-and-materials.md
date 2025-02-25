@@ -90,3 +90,12 @@ Examples:
 ||||
 |---|---|---|
 |<img width=100 src="https://m.media-amazon.com/images/I/61nHhedZFzL._AC_SX679_.jpg">|5V USB-A to 5.5mm x 2.5mm barrel connector|example: this is a pack of 2: https://www.amazon.com/dp/B079ZY3MQB|
+
+
+# Data Cable
+Connect the PortaCount to the computer.
+
+PortaCount -> RJ45 -> DB9 -> USB -> computer
+||||
+|---|---|---|
+|<img width=100 src="https://m.media-amazon.com/images/I/71tbual0wCL._AC_SX679_.jpg">|RJ45 -> DB9. The PortaCount has non-standard wiring, so using a modular adapter lets us adjust for that.|https://www.amazon.com/StarTech-com-DB9-RJ45-Modular-Adapter/dp/B00006IRQA|
