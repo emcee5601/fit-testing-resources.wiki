@@ -98,5 +98,5 @@ Connect the 8020 to the computer.
 8020 -> RJ45 -> DB9 -> USB -> computer
 ||||
 |---|---|---|
-|<img width=200 src="https://github.com/emcee5601/fit-testing-resources/blob/main/images/8020serial-wiring.png?raw=true">|RJ45 -> DB9. The 8020 has non-standard serial port wiring, so using a modular adapter lets us adjust for that. The image to the left is a working configuration.|https://www.amazon.com/StarTech-com-DB9-RJ45-Modular-Adapter/dp/B00006IRQA|
+|<img width=200 src="https://github.com/emcee5601/fit-testing-resources/blob/main/images/8020serial-wiring.png?raw=true">|RJ45 -> DB9. The 8020 has non-standard serial port wiring, so using a modular adapter lets us adjust for that. The [image](https://github.com/emcee5601/fit-testing-resources/raw/main/images/8020serial-wiring.png?raw=true) to the left is a working configuration.|https://www.amazon.com/StarTech-com-DB9-RJ45-Modular-Adapter/dp/B00006IRQA|
 
