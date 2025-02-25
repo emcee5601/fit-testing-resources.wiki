@@ -98,4 +98,4 @@ Connect the PortaCount to the computer.
 PortaCount -> RJ45 -> DB9 -> USB -> computer
 ||||
 |---|---|---|
-|<img width=100 src="https://m.media-amazon.com/images/I/71tbual0wCL._AC_SX679_.jpg">|RJ45 -> DB9. The PortaCount has non-standard wiring, so using a modular adapter lets us adjust for that.|https://www.amazon.com/StarTech-com-DB9-RJ45-Modular-Adapter/dp/B00006IRQA|
+|<img width=200 src="https://m.media-amazon.com/images/I/71tbual0wCL._AC_SX679_.jpg">|RJ45 -> DB9. The PortaCount has non-standard wiring, so using a modular adapter lets us adjust for that.|https://www.amazon.com/StarTech-com-DB9-RJ45-Modular-Adapter/dp/B00006IRQA|
