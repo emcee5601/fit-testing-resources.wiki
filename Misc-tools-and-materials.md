@@ -4,6 +4,9 @@ Mostly optional items. But maybe they'll make life easier.
 
 Some required items. They'll be in a separate section in this doc for now.
 
+# Optional items
+-----
+
 # Clearing out the condensation in the tubes
 
 Need to blow out the condensation in the tube with something?  Atmospheric air is preferred.  Using those compressed air cans is wasteful ($), bad for the environment (greenhouse gases), toxic (most of the text on the can is warnings), but fast.
@@ -103,6 +106,10 @@ Connect the 8020 to the computer.
 ||||
 |---|---|---|
 |<a href="https://github.com/emcee5601/fit-testing-resources/blob/main/images/8020serial-wiring.png?raw=true"><img width=200 src="https://github.com/emcee5601/fit-testing-resources/blob/main/images/8020serial-wiring.png?raw=true"></a>|RJ45 -> DB9. The 8020 has non-standard serial port wiring, so using a modular adapter lets us adjust for that. The [image](https://github.com/emcee5601/fit-testing-resources/raw/main/images/8020serial-wiring.png?raw=true) to the left is a working configuration.|https://www.amazon.com/StarTech-com-DB9-RJ45-Modular-Adapter/dp/B00006IRQA|
+
+
+# Necessary items
+-----
 
 
 # 99.9% alcohol
