@@ -8,6 +8,8 @@ These seem to punch standard sized holes around 3.25mm in diameter, intended for
 |---|---|---|
 |<img width=200 src="https://m.media-amazon.com/images/I/41wMYKyo1dL._AC_SX679_.jpg">| Ceiling Grid Punch Pliers. Best if the sharp punching bit is at least 13mm in length so it can fit completely through the longest probes. The one in this example is 15mm.|[example](https://www.amazon.com/dp/B089358G69)|
 
+This pin needs to be ground down to 3mm diameter. It's a replaceable part and can be removed: <img width=100 src="https://m.media-amazon.com/images/I/81Nk-1TbVjL._AC_SX679_.jpg">
+
 Pros:
 - No alignment problems
 - 1 piece
