@@ -125,7 +125,7 @@ Examples:
 
 Donning masks and adjusting fit takes a lot of time. Attaching the sampling tube to the mask while it's on the face is hard and can mess up the mask fit. We can try to avoid these problems by having a mechanism that allows for quickly attaching the tube without disturbing the mask fit.
 
-We can attach a short segment of tubing (say 2 inches) to the probe on the mask and join it to the sampling tube using a slightly larger tube (of length 1.25 inches). This lets us make the attachment without disturbing the mask. The participant can adjust and wear the mask as normal while waiting their turn. The short segment of tube must be plugged while the participant waits.
+We can attach a short segment of tubing (say 2 inches, see <a href="https://github.com/emcee5601/fit-testing-resources/wiki/Misc-tools-and-materials#sampling-tube-options">sampling tube options</a>) to the probe on the mask and join it to the sampling tube using a slightly larger tube (of length 1.25 inches). This lets us make the attachment without disturbing the mask. The participant can adjust and wear the mask as normal while waiting their turn. The short segment of tube must be plugged while the participant waits.
 
 <table>
 <tr>
