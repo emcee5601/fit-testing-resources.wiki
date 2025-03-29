@@ -121,7 +121,49 @@ Examples:
 
 # Experimental setups
 
-## Magnets instead of pushnuts / starlock washers
+## Join tubes with larger tube (quick connect idea)
+
+Donning masks and adjusting fit takes a lot of time. Attaching the sampling tube to the mask while it's on the face is hard and can mess up the mask fit. We can try to avoid these problems by having a mechanism that allows for quickly attaching the tube without disturbing the mask fit.
+
+We can attach a short segment of tubing (say 2 inches) to the probe on the mask and join it to the sampling tube using a slightly larger tube (of length 1.25 inches). This lets us make the attachment without disturbing the mask. The participant can adjust and wear the mask as normal while waiting their turn. The short segment of tube must be plugged while the participant waits.
+
+<table>
+<tr>
+<th>image</th>
+<th>description</th>
+<th>examples</th>
+</tr>
+
+<tr>
+<td><img width=200 src="https://m.media-amazon.com/images/I/51wSmnDnpDL._AC_SX679_.jpg"></td>
+<td>
+Silicone Tubing, 1/4"(6mm) ID x 5/16"(8mm) OD
+
+Use this to join the tubes.
+
+Mask > Probe > short tube > (this) silicon tube > plug
+
+</td>
+<td><a href="https://www.amazon.com/dp/B0DSJBSM4Z">https://www.amazon.com/dp/B0DSJBSM4Z</a></td>
+</tr>
+
+<tr>
+<td><img width=200 src="https://m.media-amazon.com/images/I/51WWEsUdlOL._AC_SX679_.jpg"></td>
+<td>
+Silicone Plug Mount Dia 7mm/0.28 Inch T Shaped Solid
+
+Use this to plug the mask side tube.
+
+Mask > Probe > short tube > silicon tube > (this) plug
+
+</td>
+<td><a href="https://www.amazon.com/dp/B0CQR64634">https://www.amazon.com/dp/B0CQR64634</a></td>
+</tr>
+</table>
+
+
+
+## Magnets instead of pushnuts / starlock washers (quick connect idea)
 
 "Sandwich" configuration: One magnet on the inside of the mask, one magnet on the outside of the mask. Mask and probe in between the magnets. Line up the holes.
 
