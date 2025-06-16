@@ -2,7 +2,7 @@
 
 Needed to connect the 8020 to the computer (or mobile device)
 
-## Option A
+# Option A
 
 8020 -> RJ45 -> DB9 -> USB -> computer
 
