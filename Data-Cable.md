@@ -6,6 +6,12 @@ Needed to connect the 8020 to the computer (or mobile device)
 
 8020 -> RJ45 -> DB9 -> USB -> computer
 
+Some tool-less assembly required. 
+3 parts
+* Ethernet cable
+* RJ45 -> DB9 modular adapter 
+* DB9 -> USB adapter (choose the appropriate option for your computer)
+
 ||||
 |---|---|---|
 |<a href="https://github.com/emcee5601/fit-testing-resources/blob/main/images/8020serial-wiring.png?raw=true"><img width="200" src="https://github.com/emcee5601/fit-testing-resources/blob/main/images/8020serial-wiring.png?raw=true"/></a>|RJ45 -> DB9. The 8020 has non-standard serial port wiring, so using a modular adapter lets us adjust for that. The [image](https://github.com/emcee5601/fit-testing-resources/raw/main/images/8020serial-wiring.png?raw=true) to the left is a working configuration.|https://www.amazon.com/StarTech-com-DB9-RJ45-Modular-Adapter/dp/B00006IRQA|
