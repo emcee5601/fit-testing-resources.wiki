@@ -17,5 +17,5 @@ Needed to connect the 8020 to the computer (or mobile device)
 
 ||||
 |---|---|---|
-|<img width="200" src="https://m.media-amazon.com/images/I/510ocuSkGoL._SL1500_.jpg" />|It's possible to re-crimp an RJ45 serial to USB cable. Reorder the wires so the result is 1-4-2-3-5-6-7-8 (Move 4 to 2's position and shift everything toward the center. 1,5-8 remain unchanged. 1 is CTS). See <a href="https://excalidraw.com/#json=ZnNQCzb09f6buh_sFGBu6,goClI1rhdv1r7KlhY-lUVw">this diagram</a>|example: https://www.amazon.com/dp/B0DD3CVB6W|
+|<img width="200" src="https://m.media-amazon.com/images/I/510ocuSkGoL._SL1500_.jpg" />|RJ45 -> USB. It's possible to re-crimp an RJ45 serial to USB cable. Reorder the wires so the result is 1-4-2-3-5-6-7-8 (Move 4 to 2's position and shift everything toward the center. 1,5-8 remain unchanged. 1 is CTS). See <a href="https://excalidraw.com/#json=ZnNQCzb09f6buh_sFGBu6,goClI1rhdv1r7KlhY-lUVw">this diagram</a>|example: https://www.amazon.com/dp/B0DD3CVB6W|
 
