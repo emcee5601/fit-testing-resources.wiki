@@ -106,7 +106,7 @@ Connect the 8020 to the computer.
 ||||
 |---|---|---|
 |<a href="https://github.com/emcee5601/fit-testing-resources/blob/main/images/8020serial-wiring.png?raw=true"><img width="200" src="https://github.com/emcee5601/fit-testing-resources/blob/main/images/8020serial-wiring.png?raw=true"/></a>|RJ45 -> DB9. The 8020 has non-standard serial port wiring, so using a modular adapter lets us adjust for that. The [image](https://github.com/emcee5601/fit-testing-resources/raw/main/images/8020serial-wiring.png?raw=true) to the left is a working configuration.|https://www.amazon.com/StarTech-com-DB9-RJ45-Modular-Adapter/dp/B00006IRQA|
-|<img width="200" src="https://m.media-amazon.com/images/I/510ocuSkGoL._SL1500_.jpg" />|It's possible to re-crimp a RJ45 serial to USB cable. The mapping is 2 -> 3 -> 4 -> 2. See <a href="https://excalidraw.com/#json=ZnNQCzb09f6buh_sFGBu6,goClI1rhdv1r7KlhY-lUVw">this diagram</a>|example: https://www.amazon.com/dp/B0DD3CVB6W|
+|<img width="200" src="https://m.media-amazon.com/images/I/510ocuSkGoL._SL1500_.jpg" />|It's possible to re-crimp an RJ45 serial to USB cable. The required mapping is 2 -> 3 -> 4 -> 2 (move 4 to 2's position and shift everything toward the center). See <a href="https://excalidraw.com/#json=ZnNQCzb09f6buh_sFGBu6,goClI1rhdv1r7KlhY-lUVw">this diagram</a>|example: https://www.amazon.com/dp/B0DD3CVB6W|
 
 
 
