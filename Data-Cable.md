@@ -1,4 +1,3 @@
-# Data Cable
 
 Needed to connect the 8020 to the computer (or mobile device)
 
