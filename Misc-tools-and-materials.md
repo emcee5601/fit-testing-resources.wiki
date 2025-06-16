@@ -99,7 +99,7 @@ NOTE: the 8020 uses 5V input. Make sure it's 5V. Anything higher risks damaging 
 |<img width=100 src="https://m.media-amazon.com/images/I/61nHhedZFzL._AC_SX679_.jpg">|5V USB-A to 5.5mm x 2.5mm barrel connector|example: this is a pack of 2: https://www.amazon.com/dp/B079ZY3MQB|
 
 
-# [Data Cable](wiki/Data-Cable)
+# [Data Cable](Data-Cable)
 
 
 # Necessary items
