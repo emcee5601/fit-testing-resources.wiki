@@ -1,0 +1,1 @@
+Connects the 8020 to the computer (or mobile device)
