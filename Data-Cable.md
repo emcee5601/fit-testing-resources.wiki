@@ -6,7 +6,7 @@ Needed to connect the 8020 to the computer (or mobile device)
 
 8020 -> RJ45 -> DB9 -> USB -> computer
 
-Some tool-less assembly required. 
+Some (tool-less) assembly required. 
 3 parts
 * Ethernet cable
 * RJ45 -> DB9 modular adapter 
