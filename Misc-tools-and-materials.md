@@ -100,7 +100,7 @@ NOTE: the 8020 uses 5V input. Make sure it's 5V. Anything higher risks damaging 
 
 
 # [Data Cable](Data-Cable)
-
+Moved [here](Data-Cable)
 
 # Necessary items
 -----
