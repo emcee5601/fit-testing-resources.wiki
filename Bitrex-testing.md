@@ -27,7 +27,7 @@ A nebulizer replacement kit contains the medicine cup. That's the part that will
 ||notes|example|
 |---|---|---|
 |<img width=200 src="https://m.media-amazon.com/images/I/814iSGEyhtL._AC_SX679_.jpg">|nebulizer replacement parts |$6: https://www.amazon.com/dp/B07XRTDFF4|
-|<img width=200 src="https://m.media-amazon.com/images/I/416s0gm43oL._AC_SX679_.jpg">|blood pressure bulb pump: https <br> * these are usually latex | $8 for 2: https://www.amazon.com/dp/B07QB122ZG|
+|<img width=200 src="https://m.media-amazon.com/images/I/416s0gm43oL._AC_SX679_.jpg">|blood pressure bulb pump: <br> * these are usually latex | $8 for 2: https://www.amazon.com/dp/B07QB122ZG|
 
   
 The bulb pump fits on the other end of the long tube in the replacement kit. Turn the knob so airflow goes in one direction: in the direction of the tube. This will prevent the bulb from sucking bitrex out of the medicine cup into the tube.
