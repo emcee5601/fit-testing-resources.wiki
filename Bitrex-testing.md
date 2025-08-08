@@ -16,11 +16,13 @@ From https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134AppA
 |<img width=200 src="https://m.media-amazon.com/images/I/61Xs0vxG4YL._SX522_.jpg">|testing solution | $28 for 55mL: https://www.amazon.com/dp/B000TBN93K|
 |<img width=200 src="https://m.media-amazon.com/images/I/61ebZSSkJ+L._SX522_.jpg">|pipettes. Optional. They'll make liquid measurements easier| $7 for 100, or $3.60 for 10: https://www.amazon.com/dp/B0C4JV8MZJ|
 
-## Nebulizer (~$12)
+## Nebulizer 
+
+A mechanism to aerosolize the bitrex is needed. An ultrasonic humidifier might work, but it might also break down the bitrex. A mister or perfume atomizer might work, but it might produce particles that are too large.
+
+### option A: DIY (~$12)
 
 A nebulizer replacement kit contains the medicine cup. That's the part that will aerosolize the bitrex. A hand pump can supply the air in a controlled fashion. 
-
-An ultrasonic humidifier might work, but it might also break down the bitrex. A mister or perfume atomizer might work, but it might produce particles that are too large.
 
 ||notes|example|
 |---|---|---|
@@ -28,8 +30,12 @@ An ultrasonic humidifier might work, but it might also break down the bitrex. A 
 |<img width=200 src="https://m.media-amazon.com/images/I/416s0gm43oL._AC_SX679_.jpg">|blood pressure bulb pump: https <br> * these are usually latex | $8 for 2: https://www.amazon.com/dp/B07QB122ZG|
 
   
-
 The bulb pump fits on the other end of the long tube in the replacement kit. Turn the knob so airflow goes in one direction: in the direction of the tube. This will prevent the bulb from sucking bitrex out of the medicine cup into the tube.
+
+### option B: 3M FT-13 ($100)
+||notes|example|
+|---|---|---|
+|<img width=200 src="https://res.cloudinary.com/stauffer-glove-safety/image/upload/w_500,h_500,c_pad,b_auto,q_auto/v1644855519/Product/626617.jpg">||https://www.stauffersafety.com/Product/3m-ft-13-fit-test-nebulizer-626617|
 
 ## Some sort of hood
 
