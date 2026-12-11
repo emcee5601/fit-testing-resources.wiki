@@ -56,7 +56,7 @@ These are paired with the eyelets above.
 |---|---|---|
 |<img width=200 src="https://m.media-amazon.com/images/I/51tzXX90WkL._SX522_.jpg">|3.5mm ID. These go with the eyelets above.|https://www.amazon.com/dp/B0CX5DX993|
 |<img width=200 src="https://cdn4.volusion.store/9wsnr-t9nao/v/vspfiles/photos/A12119-2T.jpg?v-cache=1729989074">|made for 4mm studs. these might a better fit |https://www.clipsandfasteners.com/4mm-Stud-Push-On-Retainer-11mm-O-D-Phosphate-p/a12119.htm|
-
+|<img width=200 src="https://m.media-amazon.com/images/I/51W1w2l1sYL._SX522_.jpg">|M4 - 304 stainless|https://www.amazon.com/dp/B0CX5D77RB|
 Examples:
 - 3.5mm ID: https://www.amazon.com/dp/B0CX5DX993
   - These are a little on the tight side
